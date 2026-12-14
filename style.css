@@ -1,0 +1,422 @@
+/*
+  Explore Japan - Japan Travel Guide
+  Original template: Free Website Templates
+  https://freewebsitetemplates.com/preview/tourismsurfing/index.html
+  This student version keeps the general template structure
+  (header, navigation, hero, content sections and footer)
+  with new Japan travel content, images and custom CSS.
+*/
+
+/* ---------- Basic page setup ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+    background-color: #fffaf7;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: #bd354f;
+}
+
+.container {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+}
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #ffffff;
+    border-bottom: 3px solid #bd354f;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 14px 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #263238;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* A simple red circle, inspired by the Japanese flag. */
+.logo-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #d32f2f;
+    flex: 0 0 auto;
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    display: block;
+    padding: 9px 14px;
+    border-radius: 20px;
+    color: #263238;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #bd354f;
+    color: #ffffff;
+}
+
+.menu-button {
+    display: none;
+    padding: 9px 14px;
+    border: 2px solid #bd354f;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #bd354f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ---------- Hero sections ---------- */
+.hero {
+    position: relative;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Dark overlay makes the white hero text easy to read. */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.58));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    padding: 70px 0;
+}
+
+.hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(42px, 7vw, 72px);
+    line-height: 1.05;
+}
+
+.hero p {
+    font-size: clamp(18px, 2.5vw, 24px);
+}
+
+.page-hero {
+    min-height: 360px;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 6px;
+    background-color: #bd354f;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #84263a;
+}
+
+/* ---------- Content sections and cards ---------- */
+.section {
+    padding: 56px 0;
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #263238;
+    font-size: 34px;
+}
+
+.section-intro {
+    max-width: 780px;
+    font-size: 18px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card-grid.three {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+    overflow: hidden;
+    border: 1px solid #f0d7dc;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #bd354f;
+}
+
+.info-band {
+    background-color: #263238;
+    color: #ffffff;
+}
+
+.info-band h2 {
+    color: #ffffff;
+}
+
+.two-column {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+.two-column img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+/* ---------- Destination articles ---------- */
+.destination {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+    margin: 34px 0;
+    padding: 24px;
+    border: 1px solid #f0d7dc;
+    border-radius: 16px;
+    background-color: #ffffff;
+}
+
+.destination img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.destination h2 {
+    color: #bd354f;
+}
+
+.best-time {
+    padding: 12px 16px;
+    border-left: 5px solid #e85d75;
+    background-color: #fff0f0;
+}
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.gallery-grid figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.07);
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.gallery-grid figcaption {
+    padding: 14px 16px;
+    font-weight: bold;
+}
+
+/* ---------- Template credit and footer ---------- */
+.template-credit {
+    margin: 20px auto 50px;
+    padding: 20px;
+    border: 2px dashed #e85d75;
+    border-radius: 12px;
+    background-color: #ffffff;
+    text-align: center;
+    font-size: 18px;
+}
+
+footer {
+    padding: 30px 16px;
+    background-color: #263238;
+    color: #ffffff;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* ---------- Mobile layout ---------- */
+@media (max-width: 850px) {
+    .menu-button {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 12px 4%;
+        background-color: #ffffff;
+        border-bottom: 3px solid #bd354f;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+    }
+
+    .card-grid,
+    .card-grid.three,
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .two-column,
+    .destination {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 440px;
+    }
+}
+
+@media (max-width: 540px) {
+    .card-grid,
+    .card-grid.three,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .destination {
+        padding: 16px;
+    }
+
+    .destination img {
+        height: 240px;
+    }
+}
+
+/* My custom Explore Japan design */
+
+.destination-finder {
+    background-color: #fff0f0;
+    padding: 30px;
+    margin: 30px auto;
+    text-align: center;
+    border-radius: 15px;
+    border: 2px solid #e85d75;
+}
+
+.destination-finder h2 {
+    color: #bd354f;
+    font-size: 28px;
+}
+
+.destination-finder input {
+    padding: 12px;
+    border: 1px solid #bd354f;
+    border-radius: 6px;
+}
+
+.destination-finder button {
+    background-color: #bd354f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.destination-finder button:hover {
+    background-color: #84263a;
+}
+
+.destination-finder #result {
+    min-height: 28px;
+    font-weight: bold;
+    color: #84263a;
+}
